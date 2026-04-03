@@ -1,5 +1,5 @@
 # GearLogic Speed Test
-#### Video Demo: [ <URL HERE>](https://youtu.be/QP6lbPb__Co)
+#### Video Demo: https://youtu.be/QP6lbPb__Co
 #### Description:
 
 GearLogic is a simple Pygame based application that simulates evaluating vehicle physics depending on various gears, acceleration bounds, capabilities, and gear shifting mechanisms. This project was inspired by my fascination with formula 1's gear shifting. You may notice that the actual output frames have no text and that is because a particular section of the pygame library is still incompatible with my systems python version. I have included the text in the code though which should ideally make reviewing it much easier. 
